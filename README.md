@@ -13,4 +13,10 @@ Manish Software is the top mobile responsive website design &amp; development co
 
 [Web Design](https://manishsoftware.com/web-design/)
 
+---
 
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
